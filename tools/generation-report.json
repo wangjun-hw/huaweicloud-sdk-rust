@@ -1,0 +1,1910 @@
+{
+  "services": [
+    {
+      "service": "aad",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 117,
+          "enums": 14,
+          "clients": 1
+        },
+        {
+          "version": "v2",
+          "models": 102,
+          "enums": 2,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "agentarts",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 1223,
+          "enums": 273,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "agentidentity",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 186,
+          "enums": 5,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "antiddos",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 39,
+          "enums": 8,
+          "clients": 1
+        },
+        {
+          "version": "v2",
+          "models": 18,
+          "enums": 3,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "aom",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 47,
+          "enums": 2,
+          "clients": 1
+        },
+        {
+          "version": "v2",
+          "models": 232,
+          "enums": 50,
+          "clients": 1
+        },
+        {
+          "version": "v3",
+          "models": 47,
+          "enums": 7,
+          "clients": 1
+        },
+        {
+          "version": "v4",
+          "models": 13,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "aos",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 311,
+          "enums": 67,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "apig",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 662,
+          "enums": 453,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "apm",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 164,
+          "enums": 14,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "as",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 240,
+          "enums": 124,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "astrozero",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 3,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "bms",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 160,
+          "enums": 50,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "cae",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 248,
+          "enums": 52,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "cbh",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 56,
+          "enums": 0,
+          "clients": 1
+        },
+        {
+          "version": "v2",
+          "models": 98,
+          "enums": 2,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "cbr",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 294,
+          "enums": 62,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "cc",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 18,
+          "enums": 8,
+          "clients": 1
+        },
+        {
+          "version": "v3",
+          "models": 509,
+          "enums": 66,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "cce",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 712,
+          "enums": 82,
+          "clients": 1
+        },
+        {
+          "version": "v5",
+          "models": 18,
+          "enums": 7,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "ccm",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 125,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "cdm",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 115,
+          "enums": 5,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "cdn",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 172,
+          "enums": 23,
+          "clients": 1
+        },
+        {
+          "version": "v2",
+          "models": 299,
+          "enums": 16,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "ces",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 138,
+          "enums": 30,
+          "clients": 1
+        },
+        {
+          "version": "v2",
+          "models": 341,
+          "enums": 100,
+          "clients": 1
+        },
+        {
+          "version": "v3",
+          "models": 13,
+          "enums": 17,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "cfw",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 624,
+          "enums": 96,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "cloudpond",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 61,
+          "enums": 7,
+          "clients": 1
+        },
+        {
+          "version": "v2",
+          "models": 51,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "cloudrtc",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 41,
+          "enums": 6,
+          "clients": 1
+        },
+        {
+          "version": "v2",
+          "models": 83,
+          "enums": 40,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "cloudtable",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 37,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "cloudtest",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 787,
+          "enums": 9,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "coc",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 492,
+          "enums": 77,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "codeartsartifact",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 187,
+          "enums": 47,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "codeartsbuild",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 417,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "codeartscheck",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 125,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "codeartsdeploy",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 212,
+          "enums": 72,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "codeartside",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 6,
+          "enums": 2,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "codeartspipeline",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 355,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "codeartsrepo",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 248,
+          "enums": 5,
+          "clients": 1
+        },
+        {
+          "version": "v4",
+          "models": 936,
+          "enums": 273,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "config",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 316,
+          "enums": 52,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "cpcs",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 133,
+          "enums": 11,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "cph",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 223,
+          "enums": 9,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "cse",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 114,
+          "enums": 32,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "csms",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 134,
+          "enums": 17,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "css",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 371,
+          "enums": 4,
+          "clients": 1
+        },
+        {
+          "version": "v2",
+          "models": 37,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "cts",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 64,
+          "enums": 42,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "das",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 1073,
+          "enums": 132,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "dataartsstudio",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 1393,
+          "enums": 394,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "dbss",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 497,
+          "enums": 27,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "dc",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 206,
+          "enums": 66,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "dcc",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 4,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "dcs",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 416,
+          "enums": 112,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "ddm",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 386,
+          "enums": 27,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "dds",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 419,
+          "enums": 34,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "deh",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 52,
+          "enums": 9,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "devstar",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 92,
+          "enums": 40,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "dli",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 452,
+          "enums": 51,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "dns",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 349,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "drs",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 264,
+          "enums": 157,
+          "clients": 1
+        },
+        {
+          "version": "v5",
+          "models": 498,
+          "enums": 269,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "dsc",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 113,
+          "enums": 20,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "dws",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 695,
+          "enums": 2,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "ecs",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 465,
+          "enums": 70,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "eg",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 209,
+          "enums": 82,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "eip",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 143,
+          "enums": 42,
+          "clients": 1
+        },
+        {
+          "version": "v3",
+          "models": 319,
+          "enums": 120,
+          "clients": 2
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "elb",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 190,
+          "enums": 48,
+          "clients": 1
+        },
+        {
+          "version": "v3",
+          "models": 491,
+          "enums": 56,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "eps",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 53,
+          "enums": 9,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "er",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 144,
+          "enums": 29,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "esw",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 59,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "evs",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 239,
+          "enums": 17,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "frs",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 109,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "functiongraph",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 281,
+          "enums": 97,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "ga",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 169,
+          "enums": 13,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "gaussdb",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 1093,
+          "enums": 74,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "gaussdbfornosql",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 495,
+          "enums": 25,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "gaussdbforopengauss",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 921,
+          "enums": 365,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "ges",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 116,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "hss",
+      "versions": [
+        {
+          "version": "v5",
+          "models": 2300,
+          "enums": 86,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "iam",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 561,
+          "enums": 21,
+          "clients": 1
+        },
+        {
+          "version": "v5",
+          "models": 308,
+          "enums": 20,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "iamaccessanalyzer",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 157,
+          "enums": 17,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "identitycenter",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 234,
+          "enums": 52,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "identitycenteroidc",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 11,
+          "enums": 5,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "identitycenterportalapi",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 12,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "identitycenterscim",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 47,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "identitycenterstore",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 160,
+          "enums": 6,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "image",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 38,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "ims",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 148,
+          "enums": 116,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "iotda",
+      "versions": [
+        {
+          "version": "v5",
+          "models": 544,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "iotdm",
+      "versions": [
+        {
+          "version": "v5",
+          "models": 50,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "iotedge",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 351,
+          "enums": 40,
+          "clients": 1
+        },
+        {
+          "version": "v3",
+          "models": 76,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "ivs",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 46,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "kafka",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 386,
+          "enums": 39,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "kms",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 241,
+          "enums": 36,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "kps",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 65,
+          "enums": 15,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "live",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 342,
+          "enums": 133,
+          "clients": 1
+        },
+        {
+          "version": "v2",
+          "models": 67,
+          "enums": 18,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "lts",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 348,
+          "enums": 89,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "mastudio",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 11,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "meeting",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 607,
+          "enums": 33,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "metastudio",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 983,
+          "enums": 238,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "modelarts",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 1351,
+          "enums": 269,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "moderation",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 48,
+          "enums": 19,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "mpc",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 244,
+          "enums": 40,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "mrs",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 85,
+          "enums": 25,
+          "clients": 1
+        },
+        {
+          "version": "v2",
+          "models": 129,
+          "enums": 23,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "msgsms",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 52,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "nat",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 203,
+          "enums": 34,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "ocr",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 278,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "oms",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 114,
+          "enums": 75,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "organizations",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 181,
+          "enums": 26,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "pangulargemodels",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 11,
+          "enums": 0,
+          "clients": 1
+        },
+        {
+          "version": "v2",
+          "models": 11,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "projectman",
+      "versions": [
+        {
+          "version": "v4",
+          "models": 635,
+          "enums": 8,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "rabbitmq",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 165,
+          "enums": 21,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "ram",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 96,
+          "enums": 7,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "rc",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 66,
+          "enums": 1,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "rds",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 1213,
+          "enums": 172,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "rfs",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 311,
+          "enums": 67,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "rgc",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 151,
+          "enums": 8,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "rms",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 183,
+          "enums": 22,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "rocketmq",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 281,
+          "enums": 43,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "scm",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 85,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "secmaster",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 1162,
+          "enums": 159,
+          "clients": 1
+        },
+        {
+          "version": "v2",
+          "models": 363,
+          "enums": 31,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "servicestage",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 199,
+          "enums": 19,
+          "clients": 1
+        },
+        {
+          "version": "v3",
+          "models": 113,
+          "enums": 34,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "sfsturbo",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 183,
+          "enums": 24,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "sis",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 54,
+          "enums": 25,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "smn",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 205,
+          "enums": 6,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "smnglobal",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 31,
+          "enums": 2,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "sms",
+      "versions": [
+        {
+          "version": "v3",
+          "models": 171,
+          "enums": 62,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "smsapi",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 8,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "sts",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 20,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "swr",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 500,
+          "enums": 136,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "tics",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 66,
+          "enums": 37,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "tms",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 78,
+          "enums": 6,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "ucs",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 284,
+          "enums": 0,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "versatile",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 24,
+          "enums": 3,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "vod",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 291,
+          "enums": 84,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "vpc",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 379,
+          "enums": 49,
+          "clients": 1
+        },
+        {
+          "version": "v3",
+          "models": 364,
+          "enums": 1,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "vpcep",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 109,
+          "enums": 36,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "vpn",
+      "versions": [
+        {
+          "version": "v5",
+          "models": 312,
+          "enums": 83,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "waf",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 922,
+          "enums": 226,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "workspace",
+      "versions": [
+        {
+          "version": "v2",
+          "models": 1568,
+          "enums": 201,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    },
+    {
+      "service": "workspaceapp",
+      "versions": [
+        {
+          "version": "v1",
+          "models": 692,
+          "enums": 31,
+          "clients": 1
+        }
+      ],
+      "clients": [],
+      "methods": 0
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "added missing request property ListAccessSitesRequest.name referenced by a client method",
+    "added missing request property ListGeipPoolsRequest.name referenced by a client method"
+  ],
+  "stats": {
+    "services": 133,
+    "versions": 159,
+    "models": 47263,
+    "enums": 7809,
+    "clients": 160,
+    "methods": 13613
+  },
+  "unsupportedParams": [
+    "ga/v1.countResourcesByTag: path resource_type uses model type model",
+    "ga/v1.createTags: path resource_type uses model type model",
+    "ga/v1.deleteTags: path resource_type uses model type model",
+    "ga/v1.listResourcesByTag: path resource_type uses model type model",
+    "ga/v1.listTags: path resource_type uses model type model",
+    "ga/v1.showResourceTags: path resource_type uses model type model"
+  ]
+}

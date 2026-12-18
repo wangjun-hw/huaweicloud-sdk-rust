@@ -1,0 +1,298 @@
+[workspace]
+members = ["huaweicloud-sdk-core", "services/*"]
+resolver = "2"
+
+[workspace.package]
+version = "3.1.226"
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/huaweicloud/huaweicloud-sdk-nodejs-v3"
+
+[package]
+name = "huaweicloud-sdk-rust"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Huawei Cloud SDK for Rust"
+keywords = ["huaweicloud", "sdk", "cloud", "api"]
+categories = ["api-bindings"]
+
+[lib]
+path = "src/lib.rs"
+
+[features]
+default = []
+aad = ["dep:huaweicloud-sdk-aad"]
+agentarts = ["dep:huaweicloud-sdk-agentarts"]
+agentidentity = ["dep:huaweicloud-sdk-agentidentity"]
+antiddos = ["dep:huaweicloud-sdk-antiddos"]
+aom = ["dep:huaweicloud-sdk-aom"]
+aos = ["dep:huaweicloud-sdk-aos"]
+apig = ["dep:huaweicloud-sdk-apig"]
+apm = ["dep:huaweicloud-sdk-apm"]
+as = ["dep:huaweicloud-sdk-as"]
+astrozero = ["dep:huaweicloud-sdk-astrozero"]
+bms = ["dep:huaweicloud-sdk-bms"]
+cae = ["dep:huaweicloud-sdk-cae"]
+cbh = ["dep:huaweicloud-sdk-cbh"]
+cbr = ["dep:huaweicloud-sdk-cbr"]
+cc = ["dep:huaweicloud-sdk-cc"]
+cce = ["dep:huaweicloud-sdk-cce"]
+ccm = ["dep:huaweicloud-sdk-ccm"]
+cdm = ["dep:huaweicloud-sdk-cdm"]
+cdn = ["dep:huaweicloud-sdk-cdn"]
+ces = ["dep:huaweicloud-sdk-ces"]
+cfw = ["dep:huaweicloud-sdk-cfw"]
+cloudpond = ["dep:huaweicloud-sdk-cloudpond"]
+cloudrtc = ["dep:huaweicloud-sdk-cloudrtc"]
+cloudtable = ["dep:huaweicloud-sdk-cloudtable"]
+cloudtest = ["dep:huaweicloud-sdk-cloudtest"]
+coc = ["dep:huaweicloud-sdk-coc"]
+codeartsartifact = ["dep:huaweicloud-sdk-codeartsartifact"]
+codeartsbuild = ["dep:huaweicloud-sdk-codeartsbuild"]
+codeartscheck = ["dep:huaweicloud-sdk-codeartscheck"]
+codeartsdeploy = ["dep:huaweicloud-sdk-codeartsdeploy"]
+codeartside = ["dep:huaweicloud-sdk-codeartside"]
+codeartspipeline = ["dep:huaweicloud-sdk-codeartspipeline"]
+codeartsrepo = ["dep:huaweicloud-sdk-codeartsrepo"]
+config = ["dep:huaweicloud-sdk-config"]
+cpcs = ["dep:huaweicloud-sdk-cpcs"]
+cph = ["dep:huaweicloud-sdk-cph"]
+cse = ["dep:huaweicloud-sdk-cse"]
+csms = ["dep:huaweicloud-sdk-csms"]
+css = ["dep:huaweicloud-sdk-css"]
+cts = ["dep:huaweicloud-sdk-cts"]
+das = ["dep:huaweicloud-sdk-das"]
+dataartsstudio = ["dep:huaweicloud-sdk-dataartsstudio"]
+dbss = ["dep:huaweicloud-sdk-dbss"]
+dc = ["dep:huaweicloud-sdk-dc"]
+dcc = ["dep:huaweicloud-sdk-dcc"]
+dcs = ["dep:huaweicloud-sdk-dcs"]
+ddm = ["dep:huaweicloud-sdk-ddm"]
+dds = ["dep:huaweicloud-sdk-dds"]
+deh = ["dep:huaweicloud-sdk-deh"]
+devstar = ["dep:huaweicloud-sdk-devstar"]
+dli = ["dep:huaweicloud-sdk-dli"]
+dns = ["dep:huaweicloud-sdk-dns"]
+drs = ["dep:huaweicloud-sdk-drs"]
+dsc = ["dep:huaweicloud-sdk-dsc"]
+dws = ["dep:huaweicloud-sdk-dws"]
+ecs = ["dep:huaweicloud-sdk-ecs"]
+eg = ["dep:huaweicloud-sdk-eg"]
+eip = ["dep:huaweicloud-sdk-eip"]
+elb = ["dep:huaweicloud-sdk-elb"]
+eps = ["dep:huaweicloud-sdk-eps"]
+er = ["dep:huaweicloud-sdk-er"]
+esw = ["dep:huaweicloud-sdk-esw"]
+evs = ["dep:huaweicloud-sdk-evs"]
+frs = ["dep:huaweicloud-sdk-frs"]
+functiongraph = ["dep:huaweicloud-sdk-functiongraph"]
+ga = ["dep:huaweicloud-sdk-ga"]
+gaussdb = ["dep:huaweicloud-sdk-gaussdb"]
+gaussdbfornosql = ["dep:huaweicloud-sdk-gaussdbfornosql"]
+gaussdbforopengauss = ["dep:huaweicloud-sdk-gaussdbforopengauss"]
+ges = ["dep:huaweicloud-sdk-ges"]
+hss = ["dep:huaweicloud-sdk-hss"]
+iam = ["dep:huaweicloud-sdk-iam"]
+iamaccessanalyzer = ["dep:huaweicloud-sdk-iamaccessanalyzer"]
+identitycenter = ["dep:huaweicloud-sdk-identitycenter"]
+identitycenteroidc = ["dep:huaweicloud-sdk-identitycenteroidc"]
+identitycenterportalapi = ["dep:huaweicloud-sdk-identitycenterportalapi"]
+identitycenterscim = ["dep:huaweicloud-sdk-identitycenterscim"]
+identitycenterstore = ["dep:huaweicloud-sdk-identitycenterstore"]
+image = ["dep:huaweicloud-sdk-image"]
+ims = ["dep:huaweicloud-sdk-ims"]
+iotda = ["dep:huaweicloud-sdk-iotda"]
+iotdm = ["dep:huaweicloud-sdk-iotdm"]
+iotedge = ["dep:huaweicloud-sdk-iotedge"]
+ivs = ["dep:huaweicloud-sdk-ivs"]
+kafka = ["dep:huaweicloud-sdk-kafka"]
+kms = ["dep:huaweicloud-sdk-kms"]
+kps = ["dep:huaweicloud-sdk-kps"]
+live = ["dep:huaweicloud-sdk-live"]
+lts = ["dep:huaweicloud-sdk-lts"]
+mastudio = ["dep:huaweicloud-sdk-mastudio"]
+meeting = ["dep:huaweicloud-sdk-meeting"]
+metastudio = ["dep:huaweicloud-sdk-metastudio"]
+modelarts = ["dep:huaweicloud-sdk-modelarts"]
+moderation = ["dep:huaweicloud-sdk-moderation"]
+mpc = ["dep:huaweicloud-sdk-mpc"]
+mrs = ["dep:huaweicloud-sdk-mrs"]
+msgsms = ["dep:huaweicloud-sdk-msgsms"]
+nat = ["dep:huaweicloud-sdk-nat"]
+ocr = ["dep:huaweicloud-sdk-ocr"]
+oms = ["dep:huaweicloud-sdk-oms"]
+organizations = ["dep:huaweicloud-sdk-organizations"]
+pangulargemodels = ["dep:huaweicloud-sdk-pangulargemodels"]
+projectman = ["dep:huaweicloud-sdk-projectman"]
+rabbitmq = ["dep:huaweicloud-sdk-rabbitmq"]
+ram = ["dep:huaweicloud-sdk-ram"]
+rc = ["dep:huaweicloud-sdk-rc"]
+rds = ["dep:huaweicloud-sdk-rds"]
+rfs = ["dep:huaweicloud-sdk-rfs"]
+rgc = ["dep:huaweicloud-sdk-rgc"]
+rms = ["dep:huaweicloud-sdk-rms"]
+rocketmq = ["dep:huaweicloud-sdk-rocketmq"]
+scm = ["dep:huaweicloud-sdk-scm"]
+secmaster = ["dep:huaweicloud-sdk-secmaster"]
+servicestage = ["dep:huaweicloud-sdk-servicestage"]
+sfsturbo = ["dep:huaweicloud-sdk-sfsturbo"]
+sis = ["dep:huaweicloud-sdk-sis"]
+smn = ["dep:huaweicloud-sdk-smn"]
+smnglobal = ["dep:huaweicloud-sdk-smnglobal"]
+sms = ["dep:huaweicloud-sdk-sms"]
+smsapi = ["dep:huaweicloud-sdk-smsapi"]
+sts = ["dep:huaweicloud-sdk-sts"]
+swr = ["dep:huaweicloud-sdk-swr"]
+tics = ["dep:huaweicloud-sdk-tics"]
+tms = ["dep:huaweicloud-sdk-tms"]
+ucs = ["dep:huaweicloud-sdk-ucs"]
+versatile = ["dep:huaweicloud-sdk-versatile"]
+vod = ["dep:huaweicloud-sdk-vod"]
+vpc = ["dep:huaweicloud-sdk-vpc"]
+vpcep = ["dep:huaweicloud-sdk-vpcep"]
+vpn = ["dep:huaweicloud-sdk-vpn"]
+waf = ["dep:huaweicloud-sdk-waf"]
+workspace = ["dep:huaweicloud-sdk-workspace"]
+workspaceapp = ["dep:huaweicloud-sdk-workspaceapp"]
+full = ["aad", "agentarts", "agentidentity", "antiddos", "aom", "aos", "apig", "apm", "as", "astrozero", "bms", "cae", "cbh", "cbr", "cc", "cce", "ccm", "cdm", "cdn", "ces", "cfw", "cloudpond", "cloudrtc", "cloudtable", "cloudtest", "coc", "codeartsartifact", "codeartsbuild", "codeartscheck", "codeartsdeploy", "codeartside", "codeartspipeline", "codeartsrepo", "config", "cpcs", "cph", "cse", "csms", "css", "cts", "das", "dataartsstudio", "dbss", "dc", "dcc", "dcs", "ddm", "dds", "deh", "devstar", "dli", "dns", "drs", "dsc", "dws", "ecs", "eg", "eip", "elb", "eps", "er", "esw", "evs", "frs", "functiongraph", "ga", "gaussdb", "gaussdbfornosql", "gaussdbforopengauss", "ges", "hss", "iam", "iamaccessanalyzer", "identitycenter", "identitycenteroidc", "identitycenterportalapi", "identitycenterscim", "identitycenterstore", "image", "ims", "iotda", "iotdm", "iotedge", "ivs", "kafka", "kms", "kps", "live", "lts", "mastudio", "meeting", "metastudio", "modelarts", "moderation", "mpc", "mrs", "msgsms", "nat", "ocr", "oms", "organizations", "pangulargemodels", "projectman", "rabbitmq", "ram", "rc", "rds", "rfs", "rgc", "rms", "rocketmq", "scm", "secmaster", "servicestage", "sfsturbo", "sis", "smn", "smnglobal", "sms", "smsapi", "sts", "swr", "tics", "tms", "ucs", "versatile", "vod", "vpc", "vpcep", "vpn", "waf", "workspace", "workspaceapp"]
+
+[dependencies]
+huaweicloud-sdk-core = { path = "huaweicloud-sdk-core" }
+huaweicloud-sdk-aad = { path = "services/aad", optional = true }
+huaweicloud-sdk-agentarts = { path = "services/agentarts", optional = true }
+huaweicloud-sdk-agentidentity = { path = "services/agentidentity", optional = true }
+huaweicloud-sdk-antiddos = { path = "services/antiddos", optional = true }
+huaweicloud-sdk-aom = { path = "services/aom", optional = true }
+huaweicloud-sdk-aos = { path = "services/aos", optional = true }
+huaweicloud-sdk-apig = { path = "services/apig", optional = true }
+huaweicloud-sdk-apm = { path = "services/apm", optional = true }
+huaweicloud-sdk-as = { path = "services/as", optional = true }
+huaweicloud-sdk-astrozero = { path = "services/astrozero", optional = true }
+huaweicloud-sdk-bms = { path = "services/bms", optional = true }
+huaweicloud-sdk-cae = { path = "services/cae", optional = true }
+huaweicloud-sdk-cbh = { path = "services/cbh", optional = true }
+huaweicloud-sdk-cbr = { path = "services/cbr", optional = true }
+huaweicloud-sdk-cc = { path = "services/cc", optional = true }
+huaweicloud-sdk-cce = { path = "services/cce", optional = true }
+huaweicloud-sdk-ccm = { path = "services/ccm", optional = true }
+huaweicloud-sdk-cdm = { path = "services/cdm", optional = true }
+huaweicloud-sdk-cdn = { path = "services/cdn", optional = true }
+huaweicloud-sdk-ces = { path = "services/ces", optional = true }
+huaweicloud-sdk-cfw = { path = "services/cfw", optional = true }
+huaweicloud-sdk-cloudpond = { path = "services/cloudpond", optional = true }
+huaweicloud-sdk-cloudrtc = { path = "services/cloudrtc", optional = true }
+huaweicloud-sdk-cloudtable = { path = "services/cloudtable", optional = true }
+huaweicloud-sdk-cloudtest = { path = "services/cloudtest", optional = true }
+huaweicloud-sdk-coc = { path = "services/coc", optional = true }
+huaweicloud-sdk-codeartsartifact = { path = "services/codeartsartifact", optional = true }
+huaweicloud-sdk-codeartsbuild = { path = "services/codeartsbuild", optional = true }
+huaweicloud-sdk-codeartscheck = { path = "services/codeartscheck", optional = true }
+huaweicloud-sdk-codeartsdeploy = { path = "services/codeartsdeploy", optional = true }
+huaweicloud-sdk-codeartside = { path = "services/codeartside", optional = true }
+huaweicloud-sdk-codeartspipeline = { path = "services/codeartspipeline", optional = true }
+huaweicloud-sdk-codeartsrepo = { path = "services/codeartsrepo", optional = true }
+huaweicloud-sdk-config = { path = "services/config", optional = true }
+huaweicloud-sdk-cpcs = { path = "services/cpcs", optional = true }
+huaweicloud-sdk-cph = { path = "services/cph", optional = true }
+huaweicloud-sdk-cse = { path = "services/cse", optional = true }
+huaweicloud-sdk-csms = { path = "services/csms", optional = true }
+huaweicloud-sdk-css = { path = "services/css", optional = true }
+huaweicloud-sdk-cts = { path = "services/cts", optional = true }
+huaweicloud-sdk-das = { path = "services/das", optional = true }
+huaweicloud-sdk-dataartsstudio = { path = "services/dataartsstudio", optional = true }
+huaweicloud-sdk-dbss = { path = "services/dbss", optional = true }
+huaweicloud-sdk-dc = { path = "services/dc", optional = true }
+huaweicloud-sdk-dcc = { path = "services/dcc", optional = true }
+huaweicloud-sdk-dcs = { path = "services/dcs", optional = true }
+huaweicloud-sdk-ddm = { path = "services/ddm", optional = true }
+huaweicloud-sdk-dds = { path = "services/dds", optional = true }
+huaweicloud-sdk-deh = { path = "services/deh", optional = true }
+huaweicloud-sdk-devstar = { path = "services/devstar", optional = true }
+huaweicloud-sdk-dli = { path = "services/dli", optional = true }
+huaweicloud-sdk-dns = { path = "services/dns", optional = true }
+huaweicloud-sdk-drs = { path = "services/drs", optional = true }
+huaweicloud-sdk-dsc = { path = "services/dsc", optional = true }
+huaweicloud-sdk-dws = { path = "services/dws", optional = true }
+huaweicloud-sdk-ecs = { path = "services/ecs", optional = true }
+huaweicloud-sdk-eg = { path = "services/eg", optional = true }
+huaweicloud-sdk-eip = { path = "services/eip", optional = true }
+huaweicloud-sdk-elb = { path = "services/elb", optional = true }
+huaweicloud-sdk-eps = { path = "services/eps", optional = true }
+huaweicloud-sdk-er = { path = "services/er", optional = true }
+huaweicloud-sdk-esw = { path = "services/esw", optional = true }
+huaweicloud-sdk-evs = { path = "services/evs", optional = true }
+huaweicloud-sdk-frs = { path = "services/frs", optional = true }
+huaweicloud-sdk-functiongraph = { path = "services/functiongraph", optional = true }
+huaweicloud-sdk-ga = { path = "services/ga", optional = true }
+huaweicloud-sdk-gaussdb = { path = "services/gaussdb", optional = true }
+huaweicloud-sdk-gaussdbfornosql = { path = "services/gaussdbfornosql", optional = true }
+huaweicloud-sdk-gaussdbforopengauss = { path = "services/gaussdbforopengauss", optional = true }
+huaweicloud-sdk-ges = { path = "services/ges", optional = true }
+huaweicloud-sdk-hss = { path = "services/hss", optional = true }
+huaweicloud-sdk-iam = { path = "services/iam", optional = true }
+huaweicloud-sdk-iamaccessanalyzer = { path = "services/iamaccessanalyzer", optional = true }
+huaweicloud-sdk-identitycenter = { path = "services/identitycenter", optional = true }
+huaweicloud-sdk-identitycenteroidc = { path = "services/identitycenteroidc", optional = true }
+huaweicloud-sdk-identitycenterportalapi = { path = "services/identitycenterportalapi", optional = true }
+huaweicloud-sdk-identitycenterscim = { path = "services/identitycenterscim", optional = true }
+huaweicloud-sdk-identitycenterstore = { path = "services/identitycenterstore", optional = true }
+huaweicloud-sdk-image = { path = "services/image", optional = true }
+huaweicloud-sdk-ims = { path = "services/ims", optional = true }
+huaweicloud-sdk-iotda = { path = "services/iotda", optional = true }
+huaweicloud-sdk-iotdm = { path = "services/iotdm", optional = true }
+huaweicloud-sdk-iotedge = { path = "services/iotedge", optional = true }
+huaweicloud-sdk-ivs = { path = "services/ivs", optional = true }
+huaweicloud-sdk-kafka = { path = "services/kafka", optional = true }
+huaweicloud-sdk-kms = { path = "services/kms", optional = true }
+huaweicloud-sdk-kps = { path = "services/kps", optional = true }
+huaweicloud-sdk-live = { path = "services/live", optional = true }
+huaweicloud-sdk-lts = { path = "services/lts", optional = true }
+huaweicloud-sdk-mastudio = { path = "services/mastudio", optional = true }
+huaweicloud-sdk-meeting = { path = "services/meeting", optional = true }
+huaweicloud-sdk-metastudio = { path = "services/metastudio", optional = true }
+huaweicloud-sdk-modelarts = { path = "services/modelarts", optional = true }
+huaweicloud-sdk-moderation = { path = "services/moderation", optional = true }
+huaweicloud-sdk-mpc = { path = "services/mpc", optional = true }
+huaweicloud-sdk-mrs = { path = "services/mrs", optional = true }
+huaweicloud-sdk-msgsms = { path = "services/msgsms", optional = true }
+huaweicloud-sdk-nat = { path = "services/nat", optional = true }
+huaweicloud-sdk-ocr = { path = "services/ocr", optional = true }
+huaweicloud-sdk-oms = { path = "services/oms", optional = true }
+huaweicloud-sdk-organizations = { path = "services/organizations", optional = true }
+huaweicloud-sdk-pangulargemodels = { path = "services/pangulargemodels", optional = true }
+huaweicloud-sdk-projectman = { path = "services/projectman", optional = true }
+huaweicloud-sdk-rabbitmq = { path = "services/rabbitmq", optional = true }
+huaweicloud-sdk-ram = { path = "services/ram", optional = true }
+huaweicloud-sdk-rc = { path = "services/rc", optional = true }
+huaweicloud-sdk-rds = { path = "services/rds", optional = true }
+huaweicloud-sdk-rfs = { path = "services/rfs", optional = true }
+huaweicloud-sdk-rgc = { path = "services/rgc", optional = true }
+huaweicloud-sdk-rms = { path = "services/rms", optional = true }
+huaweicloud-sdk-rocketmq = { path = "services/rocketmq", optional = true }
+huaweicloud-sdk-scm = { path = "services/scm", optional = true }
+huaweicloud-sdk-secmaster = { path = "services/secmaster", optional = true }
+huaweicloud-sdk-servicestage = { path = "services/servicestage", optional = true }
+huaweicloud-sdk-sfsturbo = { path = "services/sfsturbo", optional = true }
+huaweicloud-sdk-sis = { path = "services/sis", optional = true }
+huaweicloud-sdk-smn = { path = "services/smn", optional = true }
+huaweicloud-sdk-smnglobal = { path = "services/smnglobal", optional = true }
+huaweicloud-sdk-sms = { path = "services/sms", optional = true }
+huaweicloud-sdk-smsapi = { path = "services/smsapi", optional = true }
+huaweicloud-sdk-sts = { path = "services/sts", optional = true }
+huaweicloud-sdk-swr = { path = "services/swr", optional = true }
+huaweicloud-sdk-tics = { path = "services/tics", optional = true }
+huaweicloud-sdk-tms = { path = "services/tms", optional = true }
+huaweicloud-sdk-ucs = { path = "services/ucs", optional = true }
+huaweicloud-sdk-versatile = { path = "services/versatile", optional = true }
+huaweicloud-sdk-vod = { path = "services/vod", optional = true }
+huaweicloud-sdk-vpc = { path = "services/vpc", optional = true }
+huaweicloud-sdk-vpcep = { path = "services/vpcep", optional = true }
+huaweicloud-sdk-vpn = { path = "services/vpn", optional = true }
+huaweicloud-sdk-waf = { path = "services/waf", optional = true }
+huaweicloud-sdk-workspace = { path = "services/workspace", optional = true }
+huaweicloud-sdk-workspaceapp = { path = "services/workspaceapp", optional = true }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "io-util"] }
